@@ -42,7 +42,7 @@ RULES:
 
 ## Lingora repo notes
 
-**What this is.** AI-generated English practice (grammar + vocabulary) with a Chinese UI. Next.js 16.4.6 App Router, React 19.3, TypeScript, Zustand, Astryx. Single package with pnpm 11.0.9; `pnpm-workspace.yaml` only lists build approvals, it is not a workspace. No database, CI, or formatter; auth uses a configured six-digit code and one-hour JWT.
+**What this is.** AI-generated English practice (grammar + vocabulary) with a Chinese UI. Next.js 16.4.6 App Router, React 19.3, TypeScript, Zustand, Astryx. Single package with pnpm 11.0.9; `pnpm-workspace.yaml` only lists build approvals, it is not a workspace. No database, CI, or formatter; auth uses a configured six-digit code and twelve-hour JWT.
 
 ### Commands
 

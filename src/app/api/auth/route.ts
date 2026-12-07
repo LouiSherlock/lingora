@@ -59,7 +59,7 @@ export async function POST(request: Request) {
   try {
     const token = await signToken();
     clearLoginFailures(key);
-    return NextResponse.json({ token, expiresIn: 3600 });
+    return NextResponse.json({ token, expiresIn: 43200 });
   } catch {
     return NextResponse.json({ message: "登录服务尚未配置。", code: "AUTH_NOT_CONFIGURED" }, { status: 503 });
   }

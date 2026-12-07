@@ -15,7 +15,7 @@
 1. 浏览器调用 `POST /api/auth`，带上 6 位登录码换取 JWT。
 2. token 存进 `localStorage` 的 `access_token`（**不写入 Cookie**）。
 3. 之后所有受保护接口都在请求头带 `Authorization: Bearer <token>`；统一由 `src/lib/auth-client.ts` 的 `apiFetch` 自动附加。
-4. token 有效期 **1 小时**（HS256，`sub = "login-user"`，`role = "user"`）。过期或无效时，`apiFetch` 会清除 token 并派发 `auth:expired`，前端弹出登录框。
+4. token 有效期 **12 小时**（HS256，`sub = "login-user"`，`role = "user"`）。过期或无效时，`apiFetch` 会清除 token 并派发 `auth:expired`，前端弹出登录框。
 
 ### 1.2 受保护范围
 
@@ -71,7 +71,7 @@
 **成功响应 `200`**
 
 ```json
-{ "token": "<JWT>", "expiresIn": 3600 }
+{ "token": "<JWT>", "expiresIn": 43200 }
 ```
 
 **错误响应**

@@ -13,7 +13,7 @@ export function signToken() {
     .setProtectedHeader({ alg: "HS256" })
     .setSubject("login-user")
     .setIssuedAt()
-    .setExpirationTime("1h")
+    .setExpirationTime("12h")
     .sign(getSecret());
 }
 
